@@ -1,0 +1,51 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.card {
+  width: 350px;
+  background-color: #e3d7d4;
+  border-radius: 15px;
+  border: 2px solid;
+  padding: 20px;
+}
+.card__title {
+  color: #7500e2;
+  text-align: center;
+  font-family: cursive;
+}
+.card__subtitle {
+  display: block;
+  font-family: monospace;
+  font-size: 25px;
+  text-decoration: none;
+  color: #000000;
+  margin-bottom: 30px;
+  font-size: 20px;
+}
+.card__btn {
+  padding: 6px 10px;
+  background-color: rgb(0, 38, 255);
+  border: 5px double rgb(0, 38, 255);
+  border-radius: 100px;
+  font-family: cursive;
+  color: #ffffff;
+  text-align: center;
+  margin: 6px;
+}
+.card__img {
+  width: 100%;
+  height: 250px;
+  border-radius: 50%;
+}
+.fa-brands {
+  font-size: 20px;
+  background-color: cornflowerblue;
+  border-radius: 50%;
+}
+.fa-solid {
+  font-size: 20px;
+  background-color: cornflowerblue;
+  border-radius: 50%;
+}
